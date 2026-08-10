@@ -33,30 +33,6 @@ https://sampsonkpedev.vercel.app/
 - **Projects** — Full project showcase with project details
 - **Contact** — Contact information, social links and CV
 
-## Project Structure
-
-```text
-src/
-├── components/
-│   ├── Footer.tsx
-│   ├── Hero.tsx
-│   └── Navbar.tsx
-│
-├── pages/
-│   ├── Contact.tsx
-│   ├── Home.tsx
-│   └── Projects.tsx
-│
-├── App.tsx
-├── index.css
-└── main.tsx
-
-public/
-├── icons/
-├── project screenshots
-├── favicons
-└── CV
-
 ## Development
 Install dependencies:
 
@@ -82,3 +58,27 @@ Sampson Kojo Kpe
 
 GitHub: https://github.com/sampsonkpe
 LinkedIn: https://www.linkedin.com/in/sampson-kpe-394537267/
+
+## Project Structure
+
+```text
+src/
+├── components/
+│   ├── Footer.tsx
+│   ├── Hero.tsx
+│   └── Navbar.tsx
+│
+├── pages/
+│   ├── Contact.tsx
+│   ├── Home.tsx
+│   └── Projects.tsx
+│
+├── App.tsx
+├── index.css
+└── main.tsx
+
+public/
+├── icons/
+├── project screenshots
+├── favicons
+└── CV
