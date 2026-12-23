@@ -13,7 +13,15 @@ function getColor(tech: string) {
   return "bg-neutral-400";
 }
 
-function Card({ project }: any) {
+interface Project {
+  title: string;
+  image: string;
+  stack: string[];
+  github: string;
+  demo: string;
+}
+
+function Card({ project }: { project: Project }) {
   const [expanded, setExpanded] = useState(false);
   const MAX = 3;
 
@@ -99,10 +107,10 @@ function Card({ project }: any) {
 
 const preview = [
   {
-    title: "LightPath",
-    image: "/project-1.png",
-    stack: ["Python", "JavaScript", "HTML", "CSS", "PostgreSQL", "Django"],
-    github: "https://github.com/sampsonkpe/capstone-lightpath-lite",
+    title: "KAHWƐ by Maritina Foods",
+    image: "/project-4.png",
+    stack: ["Django", "TypeScript", "React", "Python", "PostgreSQL", "CSS"],
+    github: "https://github.com/sampsonkpe/maritina_ecommerce",
     demo: "",
   },
   {
